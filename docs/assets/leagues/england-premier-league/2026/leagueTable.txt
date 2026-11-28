@@ -48,7 +48,27 @@ WResult WinWResult WinLResult LossLResult LossLResult LossDResult Draw
 8
 21
 LResult LossWResult WinWResult WinLResult LossWResult WinWResult Win
-5Bournemouth
+5Brentford
+12
+5
+5
+2
+24
+11
+13
+20
+LResult LossDResult DrawWResult WinLResult LossWResult WinWResult Win
+6Leeds United
+12
+5
+5
+2
+17
+9
+8
+20
+DResult DrawDResult DrawLResult LossWResult WinWResult WinWResult Win
+7Bournemouth
 11
 5
 3
@@ -58,26 +78,6 @@ LResult LossWResult WinWResult WinLResult LossWResult WinWResult Win
 4
 18
 LResult LossWResult WinWResult WinWResult WinWResult WinWResult Win
-6Brentford
-11
-4
-5
-2
-20
-11
-9
-17
-DResult DrawLResult LossDResult DrawWResult WinLResult LossWResult Win
-7Leeds United
-11
-4
-5
-2
-14
-9
-5
-17
-LResult LossDResult DrawDResult DrawLResult LossWResult WinWResult Win
 8Chelsea
 12
 5
@@ -108,7 +108,17 @@ DResult DrawLResult LossLResult LossWResult WinWResult WinLResult Loss
 1
 15
 DResult DrawWResult WinWResult WinWResult WinLResult LossWResult Win
-11Hull City
+11Aston Villa
+12
+3
+6
+3
+16
+19
+-3
+15
+WResult WinWResult WinDResult DrawDResult DrawDResult DrawDResult Draw
+12Hull City
 11
 3
 5
@@ -118,16 +128,6 @@ DResult DrawWResult WinWResult WinWResult WinLResult LossWResult Win
 2
 14
 DResult DrawLResult LossDResult DrawDResult DrawLResult LossWResult Win
-12Aston Villa
-11
-3
-5
-3
-14
-17
--3
-14
-DResult DrawWResult WinWResult WinDResult DrawDResult DrawDResult Draw
 13Newcastle United
 11
 3
@@ -148,17 +148,27 @@ LResult LossLResult LossWResult WinLResult LossDResult DrawDResult Draw
 -5
 12
 LResult LossDResult DrawLResult LossWResult WinLResult LossWResult Win
-15Coventry City
-11
+15Ipswich Town
+12
+3
+3
+6
+17
+24
+-7
+12
+LResult LossDResult DrawDResult DrawLResult LossLResult LossDResult Draw
+16Coventry City
+12
 4
 0
-7
+8
 13
-21
--8
+24
+-11
 12
-WResult WinLResult LossLResult LossWResult WinLResult LossWResult Win
-16Fulham
+LResult LossLResult LossWResult WinLResult LossWResult WinLResult Loss
+17Fulham
 11
 2
 5
@@ -168,16 +178,6 @@ WResult WinLResult LossLResult LossWResult WinLResult LossWResult Win
 -2
 11
 LResult LossWResult WinWResult WinDResult DrawDResult DrawDResult Draw
-17Ipswich Town
-11
-3
-2
-6
-15
-22
--7
-11
-WResult WinLResult LossDResult DrawDResult DrawLResult LossLResult Loss
 18Sunderland
 11
 2
@@ -189,15 +189,15 @@ WResult WinLResult LossDResult DrawDResult DrawLResult LossLResult Loss
 9
 LResult LossLResult LossDResult DrawLResult LossWResult WinDResult Draw
 19Manchester United
-11
+12
 1
 5
-5
+6
 14
-23
--9
+27
+-13
 8
-DResult DrawDResult DrawLResult LossLResult LossDResult DrawLResult Loss
+DResult DrawLResult LossLResult LossDResult DrawLResult LossLResult Loss
 20Crystal Palace
 11
 2
