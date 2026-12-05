@@ -19,66 +19,86 @@ Form, Last 6 games, Oldest first
 30
 WResult WinWResult WinWResult WinDResult DrawDResult DrawDResult Draw
 2Manchester City
-13
+14
 8
-2
 3
-26
-16
-10
-26
-LResult LossLResult LossLResult LossDResult DrawDResult DrawWResult Win
-3Liverpool
-13
-7
-4
-2
-21
-12
-9
-25
-WResult WinLResult LossWResult WinWResult WinDResult DrawWResult Win
-4Brighton &amp; Hove Albion
-13
-7
-2
-4
-26
-10
-16
-23
-LResult LossWResult WinWResult WinLResult LossLResult LossDResult Draw
-5Bournemouth
-13
-6
-4
 3
-20
-15
-5
-22
-WResult WinWResult WinWResult WinWResult WinWResult WinDResult Draw
-6Brentford
-13
-5
-6
-2
-25
-12
-13
-21
-DResult DrawWResult WinLResult LossWResult WinWResult WinDResult Draw
-7Leeds United
-13
-5
-5
-3
+27
 17
-11
+10
+27
+LResult LossLResult LossDResult DrawDResult DrawWResult WinDResult Draw
+3Liverpool
+14
+7
+4
+3
+21
+15
 6
+25
+LResult LossWResult WinWResult WinDResult DrawWResult WinLResult Loss
+4Brighton &amp; Hove Albion
+14
+7
+3
+4
+26
+10
+16
+24
+WResult WinWResult WinLResult LossLResult LossDResult DrawDResult Draw
+5Leeds United
+14
+6
+5
+3
+19
+12
+7
+23
+LResult LossWResult WinWResult WinWResult WinLResult LossWResult Win
+6Brentford
+14
+5
+7
+2
+26
+13
+13
+22
+WResult WinLResult LossWResult WinWResult WinDResult DrawDResult Draw
+7Chelsea
+14
+7
+1
+6
+27
+24
+3
+22
+WResult WinLResult LossLResult LossLResult LossWResult WinWResult Win
+8Bournemouth
+14
+6
+4
+4
 20
-DResult DrawLResult LossWResult WinWResult WinWResult WinLResult Loss
-8Tottenham Hotspur
+17
+3
+22
+WResult WinWResult WinWResult WinWResult WinDResult DrawLResult Loss
+9Hull City
+14
+5
+6
+3
+19
+14
+5
+21
+DResult DrawLResult LossWResult WinWResult WinDResult DrawWResult Win
+10Tottenham Hotspur
 13
 5
 4
@@ -88,17 +108,7 @@ DResult DrawLResult LossWResult WinWResult WinWResult WinLResult Loss
 3
 19
 WResult WinWResult WinLResult LossWResult WinWResult WinDResult Draw
-9Chelsea
-13
-6
-1
-6
-24
-24
-0
-19
-LResult LossWResult WinLResult LossLResult LossLResult LossWResult Win
-10Newcastle United
+11Newcastle United
 13
 5
 4
@@ -108,26 +118,16 @@ LResult LossWResult WinLResult LossLResult LossLResult LossWResult Win
 -1
 19
 WResult WinLResult LossDResult DrawDResult DrawWResult WinWResult Win
-11Hull City
-13
-4
-6
-3
-17
-14
-3
-18
-DResult DrawDResult DrawLResult LossWResult WinWResult WinDResult Draw
 12Aston Villa
-13
+14
 4
-6
+7
 3
-18
-20
+21
+23
 -2
-18
-WResult WinDResult DrawDResult DrawDResult DrawDResult DrawWResult Win
+19
+DResult DrawDResult DrawDResult DrawDResult DrawWResult WinDResult Draw
 13Everton
 13
 4
@@ -139,25 +139,25 @@ WResult WinDResult DrawDResult DrawDResult DrawDResult DrawWResult Win
 17
 LResult LossWResult WinWResult WinLResult LossDResult DrawLResult Loss
 14Coventry City
-13
+14
 5
 0
-8
+9
+16
+27
+-11
 15
-24
--9
-15
-LResult LossWResult WinLResult LossWResult WinLResult LossWResult Win
+WResult WinLResult LossWResult WinLResult LossWResult WinLResult Loss
 15Nottingham Forest
-13
+14
 3
-4
+5
 6
 13
 18
 -5
-13
-DResult DrawLResult LossWResult WinLResult LossWResult WinDResult Draw
+14
+LResult LossWResult WinLResult LossWResult WinDResult DrawDResult Draw
 16Fulham
 13
 2
@@ -169,16 +169,26 @@ DResult DrawLResult LossWResult WinLResult LossWResult WinDResult Draw
 12
 WResult WinDResult DrawDResult DrawDResult DrawLResult LossDResult Draw
 17Ipswich Town
-13
+14
 3
 3
-7
-17
-26
--9
+8
+18
+28
+-10
 12
-DResult DrawDResult DrawLResult LossLResult LossDResult DrawLResult Loss
-18Sunderland
+DResult DrawLResult LossLResult LossDResult DrawLResult LossLResult Loss
+18Manchester United
+14
+2
+5
+7
+18
+30
+-12
+11
+LResult LossDResult DrawLResult LossLResult LossLResult LossWResult Win
+19Sunderland
 13
 2
 3
@@ -188,22 +198,12 @@ DResult DrawDResult DrawLResult LossLResult LossDResult DrawLResult Loss
 -12
 9
 DResult DrawLResult LossWResult WinDResult DrawLResult LossLResult Loss
-19Manchester United
-13
-1
-5
-7
-15
-29
--14
-8
-LResult LossLResult LossDResult DrawLResult LossLResult LossLResult Loss
 20Crystal Palace
-13
+14
 2
-1
+2
 10
-15
-32
+18
+35
 -17
-7
+8
