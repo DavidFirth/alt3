@@ -9,15 +9,15 @@ Goal Difference
 Points
 Form, Last 6 games, Oldest first
 1Arsenal
-13
+14
 9
-3
+4
 1
-20
+21
+11
 10
-10
-30
-WResult WinWResult WinWResult WinDResult DrawDResult DrawDResult Draw
+31
+WResult WinWResult WinDResult DrawDResult DrawDResult DrawDResult Draw
 2Manchester City
 14
 8
@@ -99,26 +99,16 @@ WResult WinWResult WinWResult WinWResult WinDResult DrawLResult Loss
 21
 DResult DrawLResult LossWResult WinWResult WinDResult DrawWResult Win
 10Tottenham Hotspur
-13
+14
+5
 5
 4
-4
-15
-12
+16
+13
 3
-19
-WResult WinWResult WinLResult LossWResult WinWResult WinDResult Draw
-11Newcastle United
-13
-5
-4
-4
-18
-19
--1
-19
-WResult WinLResult LossDResult DrawDResult DrawWResult WinWResult Win
-12Aston Villa
+20
+WResult WinLResult LossWResult WinWResult WinDResult DrawDResult Draw
+11Aston Villa
 14
 4
 7
@@ -128,16 +118,26 @@ WResult WinLResult LossDResult DrawDResult DrawWResult WinWResult Win
 -2
 19
 DResult DrawDResult DrawDResult DrawDResult DrawWResult WinDResult Draw
-13Everton
-13
-4
+12Newcastle United
+14
 5
 4
+5
+18
+20
+-2
+19
+LResult LossDResult DrawDResult DrawWResult WinWResult WinLResult Loss
+13Everton
 14
-17
+4
+6
+4
+16
+19
 -3
-17
-LResult LossWResult WinWResult WinLResult LossDResult DrawLResult Loss
+18
+WResult WinWResult WinLResult LossDResult DrawLResult LossDResult Draw
 14Coventry City
 14
 5
@@ -159,15 +159,15 @@ WResult WinLResult LossWResult WinLResult LossWResult WinLResult Loss
 14
 LResult LossWResult WinLResult LossWResult WinDResult DrawDResult Draw
 16Fulham
-13
+14
 2
-6
+7
 5
-13
-16
+15
+18
 -3
-12
-WResult WinDResult DrawDResult DrawDResult DrawLResult LossDResult Draw
+13
+DResult DrawDResult DrawDResult DrawLResult LossDResult DrawDResult Draw
 17Ipswich Town
 14
 3
@@ -178,7 +178,17 @@ WResult WinDResult DrawDResult DrawDResult DrawLResult LossDResult Draw
 -10
 12
 DResult DrawLResult LossLResult LossDResult DrawLResult LossLResult Loss
-18Manchester United
+18Sunderland
+14
+3
+3
+8
+10
+21
+-11
+12
+LResult LossWResult WinDResult DrawLResult LossLResult LossWResult Win
+19Manchester United
 14
 2
 5
@@ -188,16 +198,6 @@ DResult DrawLResult LossLResult LossDResult DrawLResult LossLResult Loss
 -12
 11
 LResult LossDResult DrawLResult LossLResult LossLResult LossWResult Win
-19Sunderland
-13
-2
-3
-8
-9
-21
--12
-9
-DResult DrawLResult LossWResult WinDResult DrawLResult LossLResult Loss
 20Crystal Palace
 14
 2
