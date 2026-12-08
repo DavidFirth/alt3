@@ -9,26 +9,36 @@ Goal Difference
 Points
 Form, Last 6 games, Oldest first
 1Wolverhampton Wanderers
-19
-11
-5
-3
-35
 20
-15
-38
-WResult WinDResult DrawWResult WinWResult WinDResult DrawWResult Win
-2West Bromwich Albion
-19
-11
+12
 5
 3
-31
-18
+36
+20
+16
+41
+DResult DrawWResult WinWResult WinDResult DrawWResult WinWResult Win
+2Middlesbrough
+20
+11
+6
+3
+37
+23
+14
+39
+DResult DrawWResult WinWResult WinLResult LossDResult DrawWResult Win
+3West Bromwich Albion
+20
+11
+6
+3
+32
+19
 13
-38
-DResult DrawWResult WinDResult DrawWResult WinWResult WinWResult Win
-3Stoke City
+39
+WResult WinDResult DrawWResult WinWResult WinWResult WinDResult Draw
+4Stoke City
 19
 12
 2
@@ -38,36 +48,26 @@ DResult DrawWResult WinDResult DrawWResult WinWResult WinWResult Win
 8
 38
 WResult WinWResult WinWResult WinWResult WinLResult LossWResult Win
-4Middlesbrough
-19
-10
-6
-3
-35
-23
-12
-36
-LResult LossDResult DrawWResult WinWResult WinLResult LossDResult Draw
-5Swansea City
-19
-10
-3
-6
-32
-24
-8
-33
-LResult LossLResult LossDResult DrawLResult LossWResult WinWResult Win
-6Birmingham City
-19
+5Birmingham City
+20
 9
+6
 5
-5
-33
-21
+36
+24
 12
-32
-WResult WinWResult WinLResult LossWResult WinLResult LossLResult Loss
+33
+WResult WinLResult LossWResult WinLResult LossLResult LossDResult Draw
+6Swansea City
+20
+10
+3
+7
+33
+26
+7
+33
+LResult LossDResult DrawLResult LossWResult WinWResult WinLResult Loss
 7Southampton
 19
 10
@@ -78,67 +78,77 @@ WResult WinWResult WinLResult LossWResult WinLResult LossLResult Loss
 15
 31
 DResult DrawLResult LossWResult WinDResult DrawWResult WinLResult Loss
-8Queens Park Rangers
-19
+8Sheffield United
+20
 7
 8
-4
-27
-21
+5
+30
+24
 6
 29
-DResult DrawWResult WinWResult WinDResult DrawDResult DrawLResult Loss
-9West Ham United
-19
+LResult LossWResult WinDResult DrawDResult DrawDResult DrawDResult Draw
+9Queens Park Rangers
+20
 7
-7
+8
 5
-40
-26
-14
-28
-DResult DrawLResult LossDResult DrawLResult LossWResult WinDResult Draw
-10Sheffield United
-19
-7
-7
-5
-28
+27
 22
-6
-28
-WResult WinLResult LossWResult WinDResult DrawDResult DrawDResult Draw
+5
+29
+WResult WinWResult WinDResult DrawDResult DrawLResult LossLResult Loss
+10Wrexham
+20
+7
+8
+5
+24
+22
+2
+29
+DResult DrawWResult WinDResult DrawWResult WinDResult DrawWResult Win
 11Blackburn Rovers
-19
+20
+8
+5
+7
+29
+30
+-1
+29
+WResult WinDResult DrawWResult WinWResult WinLResult LossDResult Draw
+12West Ham United
+20
+7
+7
+6
+40
+28
+12
+28
+LResult LossDResult DrawLResult LossWResult WinDResult DrawLResult Loss
+13Norwich City
+20
 8
 4
-7
-27
+8
+39
+30
+9
 28
--1
-28
-LResult LossWResult WinDResult DrawWResult WinWResult WinLResult Loss
-12Norwich City
-19
+WResult WinWResult WinDResult DrawDResult DrawDResult DrawDResult Draw
+14Bolton Wanderers
+20
 8
 3
-8
-37
-28
 9
+31
+37
+-6
 27
-WResult WinWResult WinWResult WinDResult DrawDResult DrawDResult Draw
-13Wrexham
-19
-6
-8
-5
-22
-22
-0
-26
-WResult WinDResult DrawWResult WinDResult DrawWResult WinDResult Draw
-14Portsmouth
+LResult LossDResult DrawLResult LossWResult WinWResult WinWResult Win
+15Portsmouth
 19
 7
 5
@@ -148,46 +158,36 @@ WResult WinDResult DrawWResult WinDResult DrawWResult WinDResult Draw
 0
 26
 WResult WinLResult LossDResult DrawWResult WinLResult LossLResult Loss
-15Bolton Wanderers
-19
-7
-3
-9
-29
-36
--7
-24
-WResult WinLResult LossDResult DrawLResult LossWResult WinWResult Win
 16Charlton Athletic
-19
-6
-5
-8
 20
-27
--7
-23
-LResult LossWResult WinLResult LossWResult WinLResult LossWResult Win
-17Millwall
-19
 6
-3
-10
-26
-32
--6
-21
-LResult LossLResult LossLResult LossLResult LossLResult LossWResult Win
-18Cardiff City
-19
 5
+9
+20
+29
+-9
+23
+WResult WinLResult LossWResult WinLResult LossWResult WinLResult Loss
+17Millwall
+20
 6
+4
+10
+28
+34
+-6
+22
+LResult LossLResult LossLResult LossLResult LossWResult WinDResult Draw
+18Cardiff City
+20
+5
+7
 8
-31
-38
+32
+39
 -7
-21
-DResult DrawWResult WinLResult LossLResult LossLResult LossWResult Win
+22
+WResult WinLResult LossLResult LossLResult LossWResult WinDResult Draw
 19Bristol City
 19
 5
@@ -199,15 +199,15 @@ DResult DrawWResult WinLResult LossLResult LossLResult LossWResult Win
 19
 LResult LossLResult LossLResult LossDResult DrawLResult LossLResult Loss
 20Watford
-19
+20
 4
-4
+5
 11
-14
-30
+17
+33
 -16
-16
-WResult WinDResult DrawLResult LossLResult LossDResult DrawLResult Loss
+17
+DResult DrawLResult LossLResult LossDResult DrawLResult LossDResult Draw
 21Lincoln City
 19
 4
