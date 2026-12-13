@@ -9,15 +9,15 @@ Goal Difference
 Points
 Form, Last 6 games, Oldest first
 1Arsenal
-14
-9
+15
+10
 4
 1
-21
-11
-10
-31
-WResult WinWResult WinDResult DrawDResult DrawDResult DrawDResult Draw
+25
+12
+13
+34
+WResult WinDResult DrawDResult DrawDResult DrawDResult DrawWResult Win
 2Manchester City
 15
 8
@@ -28,7 +28,17 @@ WResult WinWResult WinDResult DrawDResult DrawDResult DrawDResult Draw
 10
 28
 LResult LossDResult DrawDResult DrawWResult WinDResult DrawDResult Draw
-3Liverpool
+3Brighton &amp; Hove Albion
+15
+8
+3
+4
+28
+11
+17
+27
+WResult WinLResult LossLResult LossDResult DrawDResult DrawWResult Win
+4Liverpool
 15
 7
 5
@@ -38,7 +48,7 @@ LResult LossDResult DrawDResult DrawWResult WinDResult DrawDResult Draw
 6
 26
 WResult WinWResult WinDResult DrawWResult WinLResult LossDResult Draw
-4Brentford
+5Brentford
 15
 6
 7
@@ -48,16 +58,6 @@ WResult WinWResult WinDResult DrawWResult WinLResult LossDResult Draw
 15
 25
 LResult LossWResult WinWResult WinDResult DrawDResult DrawWResult Win
-5Brighton &amp; Hove Albion
-14
-7
-3
-4
-26
-10
-16
-24
-WResult WinWResult WinLResult LossLResult LossDResult DrawDResult Draw
 6Leeds United
 15
 6
@@ -78,16 +78,16 @@ WResult WinWResult WinWResult WinLResult LossWResult WinDResult Draw
 3
 23
 LResult LossLResult LossLResult LossWResult WinWResult WinDResult Draw
-8Bournemouth
-14
-6
-4
-4
-20
-17
+8Aston Villa
+15
+5
+7
 3
+27
+23
+4
 22
-WResult WinWResult WinWResult WinWResult WinDResult DrawLResult Loss
+DResult DrawDResult DrawDResult DrawWResult WinDResult DrawWResult Win
 9Newcastle United
 15
 6
@@ -98,7 +98,17 @@ WResult WinWResult WinWResult WinWResult WinDResult DrawLResult Loss
 1
 22
 DResult DrawDResult DrawWResult WinWResult WinLResult LossWResult Win
-10Hull City
+10Bournemouth
+15
+6
+4
+5
+21
+21
+0
+22
+WResult WinWResult WinWResult WinDResult DrawLResult LossLResult Loss
+11Hull City
 14
 5
 6
@@ -108,7 +118,7 @@ DResult DrawDResult DrawWResult WinWResult WinLResult LossWResult Win
 5
 21
 DResult DrawLResult LossWResult WinWResult WinDResult DrawWResult Win
-11Tottenham Hotspur
+12Tottenham Hotspur
 14
 5
 5
@@ -118,46 +128,36 @@ DResult DrawLResult LossWResult WinWResult WinDResult DrawWResult Win
 3
 20
 WResult WinLResult LossWResult WinWResult WinDResult DrawDResult Draw
-12Aston Villa
-14
-4
-7
-3
-21
-23
--2
-19
-DResult DrawDResult DrawDResult DrawDResult DrawWResult WinDResult Draw
 13Everton
-14
+15
 4
 6
-4
-16
-19
--3
+5
+17
+21
+-4
 18
-WResult WinWResult WinLResult LossDResult DrawLResult LossDResult Draw
-14Coventry City
-14
+WResult WinLResult LossDResult DrawLResult LossDResult DrawLResult Loss
+14Nottingham Forest
+15
+3
+6
+6
+15
+20
+-5
+15
+WResult WinLResult LossWResult WinDResult DrawDResult DrawDResult Draw
+15Coventry City
+15
 5
 0
-9
+10
 16
-27
--11
+33
+-17
 15
-WResult WinLResult LossWResult WinLResult LossWResult WinLResult Loss
-15Nottingham Forest
-14
-3
-5
-6
-13
-18
--5
-14
-LResult LossWResult WinLResult LossWResult WinDResult DrawDResult Draw
+LResult LossWResult WinLResult LossWResult WinLResult LossLResult Loss
 16Fulham
 15
 2
@@ -169,15 +169,15 @@ LResult LossWResult WinLResult LossWResult WinDResult DrawDResult Draw
 13
 DResult DrawDResult DrawLResult LossDResult DrawDResult DrawLResult Loss
 17Sunderland
-14
+15
 3
-3
+4
 8
-10
-21
--11
 12
-LResult LossWResult WinDResult DrawLResult LossLResult LossWResult Win
+23
+-11
+13
+WResult WinDResult DrawLResult LossLResult LossWResult WinDResult Draw
 18Ipswich Town
 15
 3
@@ -189,21 +189,21 @@ LResult LossWResult WinDResult DrawLResult LossLResult LossWResult Win
 12
 LResult LossLResult LossDResult DrawLResult LossLResult LossLResult Loss
 19Manchester United
-14
+15
 2
 5
-7
-18
-30
--12
+8
+19
+32
+-13
 11
-LResult LossDResult DrawLResult LossLResult LossLResult LossWResult Win
+DResult DrawLResult LossLResult LossLResult LossWResult WinLResult Loss
 20Crystal Palace
-14
-2
+15
+3
 2
 10
-18
-35
--17
-8
+20
+36
+-16
+11
