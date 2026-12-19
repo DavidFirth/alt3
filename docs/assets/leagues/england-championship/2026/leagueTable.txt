@@ -9,25 +9,25 @@ Goal Difference
 Points
 Form, Last 6 games, Oldest first
 1Middlesbrough
-21
-12
+22
+13
 6
 3
-40
+41
 24
-16
-42
-WResult WinWResult WinLResult LossDResult DrawWResult WinWResult Win
+17
+45
+WResult WinLResult LossDResult DrawWResult WinWResult WinWResult Win
 2Wolverhampton Wanderers
-21
+22
 12
 6
-3
-37
-21
-16
+4
+38
+24
+14
 42
-WResult WinWResult WinDResult DrawWResult WinWResult WinDResult Draw
+WResult WinDResult DrawWResult WinWResult WinDResult DrawLResult Loss
 3West Bromwich Albion
 22
 12
@@ -39,46 +39,66 @@ WResult WinWResult WinDResult DrawWResult WinWResult WinDResult Draw
 42
 WResult WinWResult WinWResult WinDResult DrawLResult LossWResult Win
 4Stoke City
-21
-13
-2
-6
-29
 22
-7
-41
-WResult WinWResult WinLResult LossWResult WinLResult LossWResult Win
-5Birmingham City
-21
-10
-6
-5
-37
-24
 13
-36
-LResult LossWResult WinLResult LossLResult LossDResult DrawWResult Win
-6Swansea City
-21
-10
-4
+3
+6
+32
+25
 7
-34
-27
-7
-34
-DResult DrawLResult LossWResult WinWResult WinLResult LossDResult Draw
-7Southampton
-21
+42
+WResult WinLResult LossWResult WinLResult LossWResult WinDResult Draw
+5Birmingham City
+22
 10
 6
-5
+6
 37
-25
-12
+26
+11
+36
+WResult WinLResult LossLResult LossDResult DrawWResult WinLResult Loss
+6Southampton
+22
+11
+6
+5
+40
+27
+13
+35
+DResult DrawWResult WinLResult LossDResult DrawLResult LossWResult Win
+7Swansea City
+22
+10
+5
+7
+35
+28
+7
+35
+LResult LossWResult WinWResult WinLResult LossDResult DrawDResult Draw
+8West Ham United
+22
+9
+7
+6
+44
+28
+16
+34
+LResult LossWResult WinDResult DrawLResult LossWResult WinWResult Win
+9Norwich City
+22
+9
+5
+8
+44
+33
+11
 32
-WResult WinDResult DrawWResult WinLResult LossDResult DrawLResult Loss
-8Sheffield United
+DResult DrawDResult DrawDResult DrawDResult DrawDResult DrawWResult Win
+10Sheffield United
 22
 8
 8
@@ -88,162 +108,142 @@ WResult WinDResult DrawWResult WinLResult LossDResult DrawLResult Loss
 7
 32
 DResult DrawDResult DrawDResult DrawDResult DrawWResult WinLResult Loss
-9Queens Park Rangers
-21
+11Queens Park Rangers
+22
 8
 8
-5
-30
-24
 6
-32
-WResult WinDResult DrawDResult DrawLResult LossLResult LossWResult Win
-10West Ham United
-21
-8
-7
-6
-42
-28
-14
 31
-DResult DrawLResult LossWResult WinDResult DrawLResult LossWResult Win
-11Bolton Wanderers
-21
-9
-3
-9
+26
+5
 32
-37
--5
-30
-DResult DrawLResult LossWResult WinWResult WinWResult WinWResult Win
-12Norwich City
-21
+DResult DrawDResult DrawLResult LossLResult LossWResult WinLResult Loss
+12Wrexham
+22
 8
-5
-8
-41
-32
-9
-29
-WResult WinDResult DrawDResult DrawDResult DrawDResult DrawDResult Draw
-13Wrexham
-21
-7
 8
 6
+26
 24
-23
-1
-29
-WResult WinDResult DrawWResult WinDResult DrawWResult WinLResult Loss
-14Portsmouth
-21
-8
-5
-8
-23
-23
-0
-29
-DResult DrawWResult WinLResult LossLResult LossWResult WinLResult Loss
-15Blackburn Rovers
-21
-8
-5
-8
-29
-31
--2
-29
-DResult DrawWResult WinWResult WinLResult LossDResult DrawLResult Loss
-16Cardiff City
-21
-6
-7
-8
-36
-40
--4
-25
-LResult LossLResult LossLResult LossWResult WinDResult DrawWResult Win
-17Charlton Athletic
-21
-6
-6
-9
-21
-30
--9
-24
-LResult LossWResult WinLResult LossWResult WinLResult LossDResult Draw
-18Millwall
-21
-6
-5
-10
-29
-35
--6
-23
-LResult LossLResult LossLResult LossWResult WinDResult DrawDResult Draw
-19Lincoln City
-21
-5
-5
-11
-21
-36
--15
-20
-LResult LossLResult LossDResult DrawLResult LossWResult WinDResult Draw
-20Bristol City
-21
-5
-4
-12
-19
-37
--18
-19
-LResult LossDResult DrawLResult LossLResult LossLResult LossLResult Loss
-21Derby County
-21
-4
-6
-11
-19
-36
--17
-18
-LResult LossLResult LossDResult DrawDResult DrawWResult WinWResult Win
-22Watford
-21
-4
-5
-12
-19
-36
--17
-17
-LResult LossLResult LossDResult DrawLResult LossDResult DrawLResult Loss
-23Burnley
-21
 2
-10
+32
+DResult DrawWResult WinDResult DrawWResult WinLResult LossWResult Win
+13Bolton Wanderers
+22
 9
-27
-40
--13
-16
-DResult DrawLResult LossWResult WinDResult DrawDResult DrawLResult Loss
-24Preston North End
-21
 3
+10
+34
+40
+-6
+30
+LResult LossWResult WinWResult WinWResult WinWResult WinLResult Loss
+14Portsmouth
+22
+8
 5
-13
-21
+9
+23
+24
+-1
+29
+WResult WinLResult LossLResult LossWResult WinLResult LossLResult Loss
+15Blackburn Rovers
+22
+8
+5
+9
+31
+34
+-3
+29
+WResult WinWResult WinLResult LossDResult DrawLResult LossLResult Loss
+16Cardiff City
+22
+7
+7
+8
+40
+41
+-1
+28
+LResult LossLResult LossWResult WinDResult DrawWResult WinWResult Win
+17Charlton Athletic
+22
+6
+7
+9
+22
+31
+-9
+25
+WResult WinLResult LossWResult WinLResult LossDResult DrawDResult Draw
+18Millwall
+22
+6
+6
+10
+30
+36
+-6
+24
+LResult LossLResult LossWResult WinDResult DrawDResult DrawDResult Draw
+19Lincoln City
+22
+5
+6
+11
+22
 37
+-15
+21
+LResult LossDResult DrawLResult LossWResult WinDResult DrawDResult Draw
+20Watford
+22
+5
+5
+12
+22
+38
 -16
-14
+20
+LResult LossDResult DrawLResult LossDResult DrawLResult LossWResult Win
+21Derby County
+22
+4
+7
+11
+20
+37
+-17
+19
+LResult LossDResult DrawDResult DrawWResult WinWResult WinDResult Draw
+22Bristol City
+22
+5
+4
+13
+20
+41
+-21
+19
+DResult DrawLResult LossLResult LossLResult LossLResult LossLResult Loss
+23Burnley
+22
+2
+11
+9
+30
+43
+-13
+17
+LResult LossWResult WinDResult DrawDResult DrawLResult LossDResult Draw
+24Preston North End
+22
+3
+6
+13
+22
+38
+-16
+15
