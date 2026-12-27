@@ -9,15 +9,15 @@ Goal Difference
 Points
 Form, Last 6 games, Oldest first
 1Arsenal
-16
+17
 11
-4
+5
 1
-28
+29
+15
 14
-14
-37
-DResult DrawDResult DrawDResult DrawDResult DrawWResult WinWResult Win
+38
+DResult DrawDResult DrawDResult DrawWResult WinWResult WinDResult Draw
 2Manchester City
 17
 10
@@ -78,7 +78,17 @@ WResult WinLResult LossWResult WinDResult DrawWResult WinLResult Loss
 12
 26
 WResult WinDResult DrawDResult DrawWResult WinLResult LossDResult Draw
-8Hull City
+8Chelsea
+17
+8
+2
+7
+33
+30
+3
+26
+LResult LossWResult WinWResult WinDResult DrawLResult LossWResult Win
+9Hull City
 17
 6
 7
@@ -88,7 +98,7 @@ WResult WinDResult DrawDResult DrawWResult WinLResult LossDResult Draw
 6
 25
 WResult WinDResult DrawWResult WinWResult WinLResult LossDResult Draw
-9Newcastle United
+10Newcastle United
 17
 7
 4
@@ -98,16 +108,6 @@ WResult WinDResult DrawWResult WinWResult WinLResult LossDResult Draw
 3
 25
 WResult WinWResult WinLResult LossWResult WinWResult WinLResult Loss
-10Chelsea
-16
-7
-2
-7
-30
-29
-1
-23
-LResult LossLResult LossWResult WinWResult WinDResult DrawLResult Loss
 11Tottenham Hotspur
 17
 6
@@ -129,15 +129,15 @@ WResult WinDResult DrawDResult DrawLResult LossLResult LossWResult Win
 23
 WResult WinDResult DrawLResult LossLResult LossDResult DrawLResult Loss
 13Nottingham Forest
-16
+17
 4
 6
-6
+7
 17
-21
--4
+23
+-6
 18
-LResult LossWResult WinDResult DrawDResult DrawDResult DrawWResult Win
+WResult WinDResult DrawDResult DrawDResult DrawWResult WinLResult Loss
 14Everton
 17
 4
@@ -159,16 +159,26 @@ DResult DrawLResult LossDResult DrawLResult LossLResult LossLResult Loss
 17
 LResult LossLResult LossWResult WinDResult DrawDResult DrawWResult Win
 16Coventry City
-16
+17
 5
 1
-10
-17
-34
--17
+11
+18
+37
+-19
 16
-WResult WinLResult LossWResult WinLResult LossLResult LossDResult Draw
-17Fulham
+LResult LossWResult WinLResult LossLResult LossDResult DrawLResult Loss
+17Manchester United
+17
+3
+5
+9
+23
+35
+-12
+14
+LResult LossLResult LossWResult WinLResult LossLResult LossWResult Win
+18Fulham
 17
 2
 7
@@ -178,7 +188,17 @@ WResult WinLResult LossWResult WinLResult LossLResult LossDResult Draw
 -12
 13
 LResult LossDResult DrawDResult DrawLResult LossLResult LossLResult Loss
-18Ipswich Town
+19Crystal Palace
+17
+3
+4
+10
+23
+39
+-16
+13
+LResult LossLResult LossDResult DrawWResult WinDResult DrawDResult Draw
+20Ipswich Town
 17
 3
 4
@@ -187,23 +207,3 @@ LResult LossDResult DrawDResult DrawLResult LossLResult LossLResult Loss
 35
 -17
 13
-DResult DrawLResult LossLResult LossLResult LossLResult LossDResult Draw
-19Crystal Palace
-16
-3
-3
-10
-22
-38
--16
-12
-LResult LossLResult LossLResult LossDResult DrawWResult WinDResult Draw
-20Manchester United
-16
-2
-5
-9
-21
-35
--14
-11
