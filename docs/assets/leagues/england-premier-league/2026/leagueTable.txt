@@ -9,15 +9,15 @@ Goal Difference
 Points
 Form, Last 6 games, Oldest first
 1Arsenal
-17
-11
+18
+12
 5
 1
-29
+31
+16
 15
-14
-38
-DResult DrawDResult DrawDResult DrawWResult WinWResult WinDResult Draw
+41
+DResult DrawDResult DrawWResult WinWResult WinDResult DrawWResult Win
 2Manchester City
 18
 10
@@ -38,7 +38,17 @@ WResult WinDResult DrawDResult DrawWResult WinWResult WinDResult Draw
 25
 34
 DResult DrawDResult DrawWResult WinWResult WinWResult WinDResult Draw
-4Leeds United
+4Liverpool
+18
+9
+6
+3
+29
+19
+10
+33
+WResult WinLResult LossDResult DrawWResult WinDResult DrawWResult Win
+5Leeds United
 18
 8
 6
@@ -48,57 +58,57 @@ DResult DrawDResult DrawWResult WinWResult WinWResult WinDResult Draw
 13
 30
 LResult LossWResult WinDResult DrawWResult WinLResult LossWResult Win
-5Liverpool
-17
-8
-6
-3
-24
-17
+6Brentford
+18
 7
-30
-DResult DrawWResult WinLResult LossDResult DrawWResult WinDResult Draw
-6Aston Villa
-17
-7
-7
-3
-31
-23
-8
-28
-DResult DrawWResult WinDResult DrawWResult WinWResult WinWResult Win
-7Brentford
-17
-6
 8
 3
+32
+18
+14
 29
-17
-12
-26
-WResult WinDResult DrawDResult DrawWResult WinLResult LossDResult Draw
-8Chelsea
-17
-8
+DResult DrawDResult DrawWResult WinLResult LossDResult DrawWResult Win
+7Chelsea
+18
+9
 2
 7
-33
+37
 30
-3
-26
-LResult LossWResult WinWResult WinDResult DrawLResult LossWResult Win
-9Newcastle United
-17
+7
+29
+WResult WinWResult WinDResult DrawLResult LossWResult WinWResult Win
+8Aston Villa
+18
+7
 7
 4
+33
+28
+5
+28
+WResult WinDResult DrawWResult WinWResult WinWResult WinLResult Loss
+9Newcastle United
+18
+7
+5
 6
-26
-23
-3
+28
 25
-WResult WinWResult WinLResult LossWResult WinWResult WinLResult Loss
-10Hull City
+3
+26
+WResult WinLResult LossWResult WinWResult WinLResult LossDResult Draw
+10Bournemouth
+18
+7
+5
+6
+24
+23
+1
+26
+DResult DrawLResult LossLResult LossDResult DrawLResult LossWResult Win
+11Hull City
 18
 6
 7
@@ -108,7 +118,7 @@ WResult WinWResult WinLResult LossWResult WinWResult WinLResult Loss
 1
 25
 DResult DrawWResult WinWResult WinLResult LossDResult DrawLResult Loss
-11Tottenham Hotspur
+12Tottenham Hotspur
 18
 6
 6
@@ -118,17 +128,17 @@ DResult DrawWResult WinWResult WinLResult LossDResult DrawLResult Loss
 1
 24
 DResult DrawDResult DrawLResult LossLResult LossWResult WinDResult Draw
-12Bournemouth
-17
-6
-5
-6
-22
-23
--1
-23
-WResult WinDResult DrawLResult LossLResult LossDResult DrawLResult Loss
-13Everton
+13Nottingham Forest
+18
+4
+7
+7
+19
+25
+-6
+19
+DResult DrawDResult DrawDResult DrawWResult WinLResult LossDResult Draw
+14Everton
 18
 4
 7
@@ -138,72 +148,62 @@ WResult WinDResult DrawLResult LossLResult LossDResult DrawLResult Loss
 -7
 19
 LResult LossDResult DrawLResult LossLResult LossLResult LossDResult Draw
-14Nottingham Forest
-17
-4
-6
-7
-17
-23
--6
+15Manchester United
 18
-WResult WinDResult DrawDResult DrawDResult DrawWResult WinLResult Loss
-15Sunderland
-17
 4
-5
-8
-16
-25
--9
-17
-LResult LossLResult LossWResult WinDResult DrawDResult DrawWResult Win
-16Coventry City
-17
-5
-1
-11
-18
-37
--19
-16
-LResult LossWResult WinLResult LossLResult LossDResult DrawLResult Loss
-17Manchester United
-17
-3
 5
 9
-23
+25
 35
--12
-14
-LResult LossLResult LossWResult WinLResult LossLResult LossWResult Win
-18Fulham
+-10
 17
+LResult LossWResult WinLResult LossLResult LossWResult WinWResult Win
+16Sunderland
+18
+4
+5
+9
+16
+27
+-11
+17
+LResult LossWResult WinDResult DrawDResult DrawWResult WinLResult Loss
+17Coventry City
+18
+5
+1
+12
+19
+40
+-21
+16
+WResult WinLResult LossLResult LossDResult DrawLResult LossLResult Loss
+18Fulham
+18
 2
 7
-8
-15
-27
--12
+9
+16
+29
+-13
 13
-LResult LossDResult DrawDResult DrawLResult LossLResult LossLResult Loss
+DResult DrawDResult DrawLResult LossLResult LossLResult LossLResult Loss
 19Crystal Palace
-17
-3
-4
-10
-23
-39
--16
-13
-LResult LossLResult LossDResult DrawWResult WinDResult DrawDResult Draw
-20Ipswich Town
-17
-3
-4
-10
 18
-35
--17
+3
+4
+11
+23
+41
+-18
+13
+LResult LossDResult DrawWResult WinDResult DrawDResult DrawLResult Loss
+20Ipswich Town
+18
+3
+4
+11
+18
+39
+-21
 13
